@@ -12,13 +12,32 @@
     />
     <link rel="stylesheet" href="hark.css" />
     <link rel="stylesheet" href="hark-hero.css" />
+    <style>
+      /* Keep the red lily (right side of the photo) in frame. */
+      .hero .x-hero-img { object-position: 85% 50%; }
+      /* The photo is pale on the left, so darken only behind the title. */
+      .x-hero-scrim {
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        pointer-events: none;
+        background: linear-gradient(to right, var(--hero-scrim-strong) 0%, var(--hero-scrim-side) 38%, transparent 62%);
+      }
+      @media (max-width: 899px) {
+        .hero .x-hero-img { object-position: 80% 50%; }
+        .x-hero-scrim {
+          background: linear-gradient(to top, var(--hero-scrim-strong) 0%, var(--hero-scrim-side) 45%, transparent 75%);
+        }
+      }
+    </style>
   </head>
   <body>
     <div class="page" id="top">
       <header class="nav glass" data-auto></header>
       <main class="main">
         <section class="hero">
-          <img class="hero__img" src="banner.jpeg" alt="White spider lilies on a black background" />
+          <img class="hero__img x-hero-img" src="red-lily-banner.jpg" alt="A single red spider lily on a pale white background" />
+          <div class="x-hero-scrim" aria-hidden="true"></div>
           <div class="hero__copy">
             <p class="hero__eyebrow">Richard · developer</p>
             <h1>w8eyzzz</h1>
