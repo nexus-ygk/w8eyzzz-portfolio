@@ -79,10 +79,11 @@
         <section class="section" id="projects" data-nav="Projects">
           <div class="head">
             <p class="head__eyebrow">What I build</p>
-            <h2>Two security tools out, two games in play, one clan running.</h2>
+            <h2>Six security tools, six browser extensions, three games, one clan running.</h2>
           </div>
           <div class="table-wrap">
             <table>
+              <caption>Security tools · Python CLIs</caption>
               <thead>
                 <tr>
                   <th scope="col">Project</th>
@@ -99,11 +100,101 @@
                   <td><a class="link" href="https://github.com/nexus-ygk/nexus-kit" target="_blank" rel="noopener">GitHub</a></td>
                 </tr>
                 <tr>
+                  <th scope="row">Dep Sentinel <small>Python CLI</small></th>
+                  <td>Scans dependencies for known CVEs via OSV.dev.</td>
+                  <td><span class="chip chip--solid">Released v1.0</span></td>
+                  <td><a class="link" href="https://github.com/nexus-ygk/dep-sentinel" target="_blank" rel="noopener">Code</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Leak Guard <small>Python CLI</small></th>
+                  <td>Catches leaked API keys before you commit. Pre-commit hook, SARIF output.</td>
+                  <td><span class="chip chip--solid">Released v1.0</span></td>
+                  <td><a class="link" href="https://github.com/nexus-ygk/leak-guard" target="_blank" rel="noopener">Code</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Pass Audit <small>Python CLI</small></th>
+                  <td>Breach-checks passwords with k-anonymity and audits password-manager exports.</td>
+                  <td><span class="chip chip--solid">Released v1.0</span></td>
+                  <td><a class="link" href="https://github.com/nexus-ygk/pass-audit" target="_blank" rel="noopener">Code</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Cert Watch <small>Python CLI</small></th>
+                  <td>Monitors TLS certificate expiry and config. CI-friendly.</td>
+                  <td><span class="chip chip--solid">Released v1.0</span></td>
+                  <td><a class="link" href="https://github.com/nexus-ygk/cert-watch" target="_blank" rel="noopener">Code</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">IOC Extract <small>Python CLI</small></th>
+                  <td>Pulls IOCs from threat reports and exports JSON, CSV or STIX.</td>
+                  <td><span class="chip chip--solid">Released v1.0</span></td>
+                  <td><a class="link" href="https://github.com/nexus-ygk/ioc-extract" target="_blank" rel="noopener">Code</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <caption>Browser extensions · Chrome and Brave</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Project</th>
+                  <th scope="col">What it is</th>
+                  <th scope="col">Status</th>
+                  <th scope="col">Links</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
                   <th scope="row">NEXUS KIT Extension <small>Chrome · Brave</small></th>
                   <td>The kit as a browser extension: one-click site recon, 13 tools, right-click actions.</td>
                   <td><span class="chip chip--solid">Released v1.0</span></td>
                   <td><a class="link" href="https://github.com/nexus-ygk/nexus-kit-extension" target="_blank" rel="noopener">GitHub</a></td>
                 </tr>
+                <tr>
+                  <th scope="row">Phish Lens <small>Chrome · Brave</small></th>
+                  <td>Flags lookalike and punycode links.</td>
+                  <td><span class="chip chip--solid">Released v1.0</span></td>
+                  <td><a class="link" href="https://github.com/nexus-ygk/phish-lens" target="_blank" rel="noopener">Code</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Privacy X-Ray <small>Chrome · Brave</small></th>
+                  <td>Shows trackers, cookies and fingerprinting, with a privacy grade.</td>
+                  <td><span class="chip chip--solid">Released v1.0</span></td>
+                  <td><a class="link" href="https://github.com/nexus-ygk/privacy-xray" target="_blank" rel="noopener">Code</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Header Hawk <small>Chrome · Brave</small></th>
+                  <td>Grades a site's security headers from A+ to F.</td>
+                  <td><span class="chip chip--solid">Released v1.0</span></td>
+                  <td><a class="link" href="https://github.com/nexus-ygk/header-hawk" target="_blank" rel="noopener">Code</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Site Recon Lens <small>Chrome · Brave</small></th>
+                  <td>One-click domain intel: RDAP, DNS, certs, Wayback.</td>
+                  <td><span class="chip chip--solid">Released v1.0</span></td>
+                  <td><a class="link" href="https://github.com/nexus-ygk/site-recon-lens" target="_blank" rel="noopener">Code</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Focus Forge <small>Chrome · Brave</small></th>
+                  <td>Pomodoro timer and distraction blocker.</td>
+                  <td><span class="chip chip--solid">Released v1.0</span></td>
+                  <td><a class="link" href="https://github.com/nexus-ygk/focus-forge" target="_blank" rel="noopener">Code</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <caption>Games</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Project</th>
+                  <th scope="col">What it is</th>
+                  <th scope="col">Status</th>
+                  <th scope="col">Links</th>
+                </tr>
+              </thead>
+              <tbody>
                 <tr>
                   <th scope="row">Higanbana Strike <small>3D browser FPS</small></th>
                   <td>Counter-Strike: Source style 5v5 bomb defusal against bots on de_higanbana, with buy menu, economy and recoil.</td>
@@ -116,6 +207,27 @@
                   <td><span class="chip">In development</span></td>
                   <td><a class="link" href="https://nexus-ygk.github.io/w8eyzzz-browser-game/" target="_blank" rel="noopener">Play</a> · <a class="link" href="https://github.com/nexus-ygk/w8eyzzz-browser-game" target="_blank" rel="noopener">Code</a></td>
                 </tr>
+                <tr>
+                  <th scope="row">Case Drop <small>Browser extension</small></th>
+                  <td>A just-for-fun CS2-style case opening simulator.</td>
+                  <td><span class="chip">Playable</span></td>
+                  <td><a class="link" href="https://github.com/nexus-ygk/case-drop" target="_blank" rel="noopener">Code</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <caption>Community and sites</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Project</th>
+                  <th scope="col">What it is</th>
+                  <th scope="col">Status</th>
+                  <th scope="col">Links</th>
+                </tr>
+              </thead>
+              <tbody>
                 <tr>
                   <th scope="row">Higabana [HGB] <small>CS2 clan</small></th>
                   <td>The Counter-Strike 2 clan I lead.</td>
